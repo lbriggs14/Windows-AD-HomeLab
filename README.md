@@ -8,11 +8,11 @@ Each lab builds on the one before it and includes the steps I took, screenshots,
 
 I'm a U.S. Air Force veteran (Staff Sergeant, 6 years). I've supervised people and run whole sections of work. Now I'm moving into IT, starting with Help Desk and systems support roles. I'm currently enrolled in the RapidAscent cybersecurity program.
 
-- LinkedIn: www.linkedin.com/in/logan-r-briggs
+- LinkedIn: [linkedin.com/in/logan-r-briggs](https://www.linkedin.com/in/logan-r-briggs)
 - Location: Phoenix, AZ
 
 ## Lab Environment
-
+|---|---|
 | Component | Details |
 | Hypervisor | VMware Workstation Pro |
 | Domain Controller | Windows Server (TODO: version), AD DS + DNS |
@@ -21,7 +21,7 @@ I'm a U.S. Air Force veteran (Staff Sergeant, 6 years). I've supervised people a
 | Domain name | TODO: e.g. `lab.local` |
 
 ## Labs
-
+|---|---|---|---|
 | # | Lab | Skills | Status |
 | 01 | [Domain Controller + Windows 11 Client](labs/lab-01-domain-controller/README.md) | AD DS, DNS, static IP, domain join, OUs, users | In progress |
 | 02 | Group Policy (planned) | GPOs, password policy, mapped drives, desktop restrictions | Planned |
