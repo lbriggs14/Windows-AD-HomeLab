@@ -12,8 +12,8 @@ I'm a U.S. Air Force veteran (Staff Sergeant, 6 years). I've supervised people a
 - Location: Phoenix, AZ
 
 ## Lab Environment
-|---|---|
 | Component | Details |
+|---|---|
 | Hypervisor | VMware Workstation Pro |
 | Domain Controller | Windows Server (TODO: version), AD DS + DNS |
 | Client | Windows 11 (TODO: edition) |
@@ -21,8 +21,8 @@ I'm a U.S. Air Force veteran (Staff Sergeant, 6 years). I've supervised people a
 | Domain name | TODO: e.g. `lab.local` |
 
 ## Labs
-|---|---|---|---|
 | # | Lab | Skills | Status |
+|---|---|---|---|
 | 01 | [Domain Controller + Windows 11 Client](labs/lab-01-domain-controller/README.md) | AD DS, DNS, static IP, domain join, OUs, users | In progress |
 | 02 | Group Policy (planned) | GPOs, password policy, mapped drives, desktop restrictions | Planned |
 | 03 | File Shares & Permissions (planned) | NTFS vs. share permissions, security groups | Planned |
